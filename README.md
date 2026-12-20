@@ -198,6 +198,65 @@ Major update with comprehensive redesign and new features.
 
 For detailed changelogs of previous versions (1.0.0 - 1.3.0), visit our [documentation](https://tailadmin.com/docs/update-logs/).
 
+## 🤖 For AI Agents: Quick Reference
+
+Use this template as reference for building admin dashboards. Key conventions:
+
+### Atomic Design Structure (partial implementation)
+
+| Level | Folder | Examples |
+|-------|--------|----------|
+| **Atoms** | `src/partials/others/ui-elements/` | buttons, badges, avatars, alerts, inputs |
+| **Molecules** | `src/partials/common/`, `src/partials/others/ui-elements/*/` | input groups, search bar, metric cards, dropdowns |
+| **Organisms** | `src/partials/layout/app-layout/` | header, sidebar, theme-toggler, notification-dropdown |
+| **Templates** | `src/pages/` | index, profile, calendar, form-elements, tables |
+| **Pages** | `src/partials/main/*/` | dashboard widgets, page sections |
+
+**Pattern:** HTML partials are included via `<include src="./file.html">`. Reusable components live under `ui-elements/` and `common/`.
+
+### Clean Code Characteristics
+
+✅ **Good practices:**
+- Semantic HTML (`<header>`, `<button>`, `<form>`, `<input>`)
+- Accessibility: `aria-label`, `aria-haspopup`, `aria-expanded`, `:aria-expanded`
+- i18n ready: `x-text="$t('key')"` with locales in `src/locales/en/common.json`
+- Dark mode: Tailwind `dark:` classes on every element
+- RTL support: `rtl:text-right`, `rtl:-scale-x-100`
+- Responsive: `sm:`, `xl:` breakpoints
+- Modular: partials included per section
+
+⚠️ **Limitations to know:**
+- Utility class soup: long Tailwind class strings on elements
+- Inline Alpine.js logic: `@click`, `x-data`, `x-show` written directly in HTML
+- Inline SVG icons: no icon component system
+- No CSS variables/design tokens: colors hardcoded as Tailwind classes (`bg-brand-500`, `text-gray-800`)
+- Repeated `dark:` classes per element
+
+### Quick Conventions for AI Agents
+
+- **Buttons:** Check `src/partials/others/ui-elements/buttons/` for variants (default, destructive, outline, ghost, link)
+- **Layout:** Header in `src/partials/layout/app-layout/header/`, Sidebar in `src/partials/layout/app-layout/sidebar/`
+- **Charts:** ApexCharts via `src/js/components/charts/`, chart partials in `src/partials/main/dashboard/ecommerce/statistics-chart/`
+- **Forms:** `src/partials/main/forms/form-elements/` (inputs, checkboxes, radio, select, toggle, etc.)
+- **Tables:** `src/partials/main/tables/basic-tables/`
+- **Auth pages:** `src/partials/others/auth/sign-in/`, `src/partials/others/auth/sign-up/`
+- **Pages:** Full pages in `src/pages/` with `(admin-layout)` and `(full-width-pages)` subfolders
+
+### Tech Stack
+
+- HTML + Alpine.js + Tailwind CSS v4
+- Webpack for bundling
+- ApexCharts for charts
+- MapLibre GL / Leaflet for maps
+- FullCalendar for calendar
+
+### Demo
+
+- HTML Version: https://demo.tailadmin.com/
+- Website: https://tailadmin.com
+
+---
+
 ## License
 
 The community edition of TailAdmin is released under the MIT License.
