@@ -1,27 +1,26 @@
 # TailAdmin - Free Tailwind Admin Dashboard Template
 
-TailAdmin is a high-quality, open-source, and **free Tailwind CSS admin template** that is perfect for creating data-rich backends,
-powerful web applications and dashboard-admin projects.
+template admin dashboard gratis pake tailwind css, cocok buat bikin backend, web app, dan dashboard admin.
 
 ![TailAdmin Dashboard Preview](./banner.png)
 
 ## Overview
 
-TailAdmin provides essential UI components and layouts for building feature-rich, data-driven admin dashboards and control panels. It's built using:
+template ini punya komponen ui dan layout penting buat bikin admin dashboard yang kaya fitur. pake:
 
-- HTML
-- Alpine.js
-- Tailwind CSS
-- and Webpack (for bundling)
+- html
+- alpine.js
+- tailwind css
+- webpack (buat bundling)
 
 ### Quick Links
 
-- [✨ Visit Website](https://tailadmin.com)
-- [📄 Documentation](https://tailadmin.com/docs)
-- [🖥️ Demo (HTML Version)](https://demo.tailadmin.com/)
-- [⬇️ Download](https://tailadmin.com/download)
-- [🖌️ Figma Design File (Community Edition)](https://www.figma.com/community/file/1463141366275764364)
-- [⚡ Get PRO Version](https://tailadmin.com/pricing)
+- [Visit Website](https://tailadmin.com)
+- [Documentation](https://tailadmin.com/docs)
+- [Demo HTML Version](https://demo.tailadmin.com/)
+- [Download](https://tailadmin.com/download)
+- [Figma Design File Community Edition](https://www.figma.com/community/file/1463141366275764364)
+- [Get PRO Version](https://tailadmin.com/pricing)
 
 ### Demos
 
@@ -40,46 +39,43 @@ TailAdmin provides essential UI components and layouts for building feature-rich
 
 ### Prerequisites
 
-To get started with TailAdmin, ensure you have the following prerequisites installed and set up:
-
-- Node.js 18.x or later
+- Node.js 18.x atau lebih baru
 
 ### Cloning the Repository
-
-Clone the repository using the following command:
 
 ```bash
 git clone https://github.com/TailAdmin/tailadmin-free-tailwind-dashboard-template.git
 ```
 
-> Windows Users: place the repository near the root of your drive if you face issues while cloning.
+windows user: taruh repo di root drive kalo ada masalah saat clone.
 
 1. Install dependencies:
 
    ```bash
    npm install
-   # or
+   # atau
    yarn install
    ```
 
-2. Start the development server:
+2. Start dev server:
+
    ```bash
    npm run start
-   # or
+   # atau
    yarn start
    ```
 
 ## Components
 
-TailAdmin is a pre-designed starting point for building a web-based dashboard using HTML, Alpine.js and Tailwind CSS. The template includes:
+template awal buat bikin dashboard web pake html, alpine.js, dan tailwind css. ada:
 
-- Sophisticated and accessible sidebar
-- Data visualization components
-- Prebuilt profile management and 404 page
-- Tables and Charts(Line and Bar)
-- Authentication forms and input elements
-- Alerts, Dropdowns, Modals, Buttons and more
-- Can't forget Dark Mode 🕶️
+- sidebar yang bagus dan accessible
+- komponen visualisasi data
+- halaman profile dan 404 bawaan
+- tabel dan chart (line dan bar)
+- form auth dan input elemen
+- alerts, dropdowns, modals, buttons, dan lain-lain
+- dark mode
 
 ## Feature Comparison
 
@@ -98,157 +94,159 @@ TailAdmin is a pre-designed starting point for building a web-based dashboard us
 - Complete Figma design system file
 - Email support
 
-To learn more about pro version features and pricing, visit our [pricing page](https://tailadmin.com/pricing).
+baca fitur dan harga pro di [pricing page](https://tailadmin.com/pricing).
 
 ## Update Logs
 
 ### Version 2.5.1 - [November 17, 2026]
 
-- Updated sidebar widget label to "Purchase Now" and refined sidebar header spacing.
-- Replaced the filled eye icon with a stroke icon in password toggles, inputs, and dropzone preview.
-- Updated 404 page and countdown timer title sizing.
-- Hid the native dropdown arrow on phone number country selects.
-- Improved RTL support for ApexCharts and `flatpickr` calendars.
+- ganti label sidebar widget jadi "Purchase Now" dan rapihin spacing header sidebar.
+- ganti icon mata filled jadi stroke di password toggles, inputs, dan dropzone preview.
+- update halaman 404 dan ukuran title countdown timer.
+- sembunyiin native dropdown arrow di country select nomor telepon.
+- perbaiki RTL support buat ApexCharts dan `flatpickr` calendars.
 
 ### Version 2.5.0 - [October 26, 2026]
 
-- Added new HR dashboards.
-- Integrated `@tanstack/alpine-table` for robust table interaction.
-- Updated AI Assistant pages with shared layout.
-- Moved AI Settings pages into dedicated subpage.
-- Updated 404 error page with clean redirect handling.
-- Decoupled monolithic page templates into reusable, modular Alpine.js partials, and UI elements.
-- Modularized ApexCharts partials.
-- Decreased custom CSS variables and color tokens.
-- Added micro-animations using `tw-animate-css`.
-- Integrated `@alpinejs/focus` for accessible dialogs, modals, and keyboard focus trapping.
-- Optimized Webpack asset compilation.
-- Updated core libraries including Alpine.js plugins, FullCalendar, and Swiper.
+- tambah HR dashboards baru.
+- integrate `@tanstack/alpine-table` buat interaksi tabel yang kuat.
+- update AI Assistant pages pake shared layout.
+- pindah AI Settings pages ke subpage tersendiri.
+- update halaman error 404 pake clean redirect handling.
+- pecah page template yang monolitik jadi reusable, modular Alpine.js partials dan UI elements.
+- modularize ApexCharts partials.
+- kurangi custom CSS variables dan color tokens.
+- tambah micro-animasi pake `tw-animate-css`.
+- integrate `@alpinejs/focus` buat dialog, modals, dan keyboard focus trapping yang accessible.
+- optimasi Webpack asset compilation.
+- update core libraries termasuk Alpine.js plugins, FullCalendar, dan Swiper.
 
 ### Version 2.4.0 - [September 13, 2026]
 
-- Added Internationalization (Multi Language) support.
-- Updated complete template styles to support RTL.
-- Added Yearly View into calendar page.
-- Added new requested components and fixed noted accessibility issues.
-- Updated project structure and compositions for easy adaption.
-- Added AGENTS.md to easily work with AI Agents.
-- Updated all the packages and libraries to the latest versions. Also removed unused packages.
+- tambah Internationalization (Multi Language) support.
+- update semua style template support RTL.
+- tambah Yearly View di halaman calendar.
+- tambah komponen yang diminta dan perbaiki masalah accessibility.
+- update project structure dan composition biar gampang diadaptasi.
+- tambah AGENTS.md biar gampang kerja sama ama AI Agents.
+- update semua package ke versi terbaru. hapus package yang nggak dipake.
 
 ### Version 2.3.1 - [May 23, 2026]
 
-- Added AI Settings page to configure models, keys, and token limits.
-- Added Maps page with MapLibre GL, Leaflet, and iframe styles.
-- Added Vector Maps page powered by AmCharts 5 geodata (World & USA).
-- Added Radar Charts page with 3 unique formats.
-- Added Radial Progress Charts page featuring 4 custom layout templates.
-- Introduced new Bar Charts Five & Six and Pie Charts Four & Five.
+- tambah AI Settings page buat ngatur model, key, dan token limits.
+- tambah Maps page pake MapLibre GL, Leaflet, dan iframe styles.
+- tambah Vector Maps page pake AmCharts 5 geodata (World & USA).
+- tambah Radar Charts page pake 3 format unik.
+- tambah Radial Progress Charts page pake 4 custom layout template.
+- tambah Bar Charts Five & Six dan Pie Charts Four & Five.
 
-### Version 2.3.0 - [April 28, 2026]
+### Version 2.3.0 - [April 28, 2025]
 
-- Added **AI Dashboard** with token usage and revenue tracking.
-- Added **Sales Dashboard** with retention and multi-channel analytics.
-- Added **Finance Dashboard** with cashflow and balance management.
-- Introduced **6 New Layout variations** for improved UI flexibility.
-- Integrated **Advanced Data Visualization** with 7+ new chart types.
+- tambah AI Dashboard pake token usage dan revenue tracking.
+- tambah Sales Dashboard pake retention dan multi-channel analytics.
+- tambah Finance Dashboard pake cashflow dan balance management.
+- tambah 6 Layout variations baru buat fleksibilitas UI yang lebih baik.
+- integrate Advanced Data Visualization pake 7+ chart type baru.
 
 ### Version 2.0.1 - [February 27, 2025]
 
 #### Update Overview
 
-- Upgraded to Tailwind CSS v4 for better performance and efficiency.
-- Updated class usage to match the latest syntax and features.
-- Replaced deprecated class and optimized styles.
+- upgrade ke Tailwind CSS v4 buat performa dan efisiensi lebih baik.
+- update class usage supaya cocok sama syntax dan fitur terbaru.
+- ganti class yang deprecated dan optimasi styles.
 
 #### Next Steps
 
-- Run npm install or yarn install to update dependencies.
-- Check for any style changes or compatibility issues.
-- Refer to the Tailwind CSS v4 [Migration Guide](https://tailwindcss.com/docs/upgrade-guide) on this release. if needed.
-- This update keeps the project up to date with the latest Tailwind improvements. 🚀
+- jalankan npm install atau yarn install buat update dependencies.
+- cek ada style changes atau compatibility issues nggak.
+- lihat Tailwind CSS v4 [Migration Guide](https://tailwindcss.com/docs/upgrade-guide) kalo perlu.
+- update ini biar project tetep up-to-date sama Tailwind terbaru.
 
 ### Version 2.0.0 - [February 2025]
 
-Major update with comprehensive redesign and new features.
+Major update dengan redesign comprehensif dan fitur baru.
 
 #### Major Improvements
 
-- Complete UI redesign of all pages and components
-- Enhanced user interface with new elements
-- Improved responsiveness and accessibility
-- New features: collapsible sidebar, chat, and calendar
-- Updated data visualization components
+- complete UI redesign semua page dan components
+- UI yang lebih baik
+- responsiveness dan accessibility yang lebih baik
+- fitur baru: collapsible sidebar, chat, dan calendar
+- update data visualization components
 
 #### New Features
 
-- Redesigned dashboards (Ecommerce, Analytics, Marketing, CRM)
-- Enhanced navigation with improved header and breadcrumbs
-- Advanced table components with sorting and filtering
-- New UI components (Avatar, Alert, Ribbon)
-- Full-featured calendar with drag-and-drop
+- redesign dashboards (Ecommerce, Analytics, Marketing, CRM)
+- navigation yang lebih baik pake header dan breadcrumbs baru
+- table components advanced pake sorting dan filtering
+- UI components baru (Avatar, Alert, Ribbon)
+- calendar full fitur pake drag-and-drop
 
 #### Breaking Changes
 
-- Updated sidebar component API
-- New charting library implementation
-- Revised authentication system
-- **Deprecations:** SimpleTable component and legacy icon set
+- update sidebar component API
+- charting library implementation baru
+- authentication system direvisi
+- **Deprecations:** SimpleTable component dan legacy icon set
 
 #### Previous Versions
 
-For detailed changelogs of previous versions (1.0.0 - 1.3.0), visit our [documentation](https://tailadmin.com/docs/update-logs/).
+baca changelog detail versi lama (1.0.0 - 1.3.0) di [documentation](https://tailadmin.com/docs/update-logs/).
 
-## 🤖 For AI Agents: Quick Reference
+## Panduan buat AI Agent
 
-Use this template as reference for building admin dashboards. Key conventions:
+pake template ini sebagai referensi buat bikin admin dashboard. konvensi penting biar gak halu:
 
-### Atomic Design Structure (partial implementation)
+### Struktur Atomic Design (versi simpel)
 
-| Level | Folder | Examples |
-|-------|--------|----------|
-| **Atoms** | `src/partials/others/ui-elements/` | buttons, badges, avatars, alerts, inputs |
-| **Molecules** | `src/partials/common/`, `src/partials/others/ui-elements/*/` | input groups, search bar, metric cards, dropdowns |
-| **Organisms** | `src/partials/layout/app-layout/` | header, sidebar, theme-toggler, notification-dropdown |
-| **Templates** | `src/pages/` | index, profile, calendar, form-elements, tables |
-| **Pages** | `src/partials/main/*/` | dashboard widgets, page sections |
+| Level | Folder | Contoh |
+|-------|--------|--------|
+| Atoms | `src/partials/others/ui-elements/` | buttons, badges, avatars, alerts, inputs |
+| Molecules | `src/partials/common/`, `src/partials/others/ui-elements/*/` | input groups, search bar, metric cards, dropdowns |
+| Organisms | `src/partials/layout/app-layout/` | header, sidebar, theme-toggler, notification-dropdown |
+| Templates | `src/pages/` | index, profile, calendar, form-elements, tables |
+| Pages | `src/partials/main/*/` | dashboard widgets, page sections |
 
-**Pattern:** HTML partials are included via `<include src="./file.html">`. Reusable components live under `ui-elements/` and `common/`.
+pattern: partial html di-include pake `<include src="./file.html">`. komponen reusable ada di `ui-elements/` dan `common/`.
 
-### Clean Code Characteristics
+### Clean Code
 
-✅ **Good practices:**
-- Semantic HTML (`<header>`, `<button>`, `<form>`, `<input>`)
-- Accessibility: `aria-label`, `aria-haspopup`, `aria-expanded`, `:aria-expanded`
-- i18n ready: `x-text="$t('key')"` with locales in `src/locales/en/common.json`
-- Dark mode: Tailwind `dark:` classes on every element
-- RTL support: `rtl:text-right`, `rtl:-scale-x-100`
-- Responsive: `sm:`, `xl:` breakpoints
-- Modular: partials included per section
+yang baik:
 
-⚠️ **Limitations to know:**
-- Utility class soup: long Tailwind class strings on elements
-- Inline Alpine.js logic: `@click`, `x-data`, `x-show` written directly in HTML
-- Inline SVG icons: no icon component system
-- No CSS variables/design tokens: colors hardcoded as Tailwind classes (`bg-brand-500`, `text-gray-800`)
-- Repeated `dark:` classes per element
+- semantic html (`<header>`, `<button>`, `<form>`, `<input>`)
+- accessibility: `aria-label`, `aria-haspopup`, `aria-expanded`, `:aria-expanded`
+- i18n siap pakai: `x-text="$t('key')"` dengan locales di `src/locales/en/common.json`
+- dark mode: tailwind `dark:` classes di setiap elemen
+- rtl support: `rtl:text-right`, `rtl:-scale-x-100`
+- responsive: breakpoint `sm:`, `xl:`
+- modular: partials per section
 
-### Quick Conventions for AI Agents
+yang perlu diketahui:
 
-- **Buttons:** Check `src/partials/others/ui-elements/buttons/` for variants (default, destructive, outline, ghost, link)
-- **Layout:** Header in `src/partials/layout/app-layout/header/`, Sidebar in `src/partials/layout/app-layout/sidebar/`
-- **Charts:** ApexCharts via `src/js/components/charts/`, chart partials in `src/partials/main/dashboard/ecommerce/statistics-chart/`
-- **Forms:** `src/partials/main/forms/form-elements/` (inputs, checkboxes, radio, select, toggle, etc.)
-- **Tables:** `src/partials/main/tables/basic-tables/`
-- **Auth pages:** `src/partials/others/auth/sign-in/`, `src/partials/others/auth/sign-up/`
-- **Pages:** Full pages in `src/pages/` with `(admin-layout)` and `(full-width-pages)` subfolders
+- utility class soup: class tailwind panjang di setiap elemen
+- inline alpine.js logic: `@click`, `x-data`, `x-show` langsung di html
+- inline svg icons: nggak ada icon component system
+- nggak ada css variables/design tokens: warna hardcoded pake tailwind classes (`bg-brand-500`, `text-gray-800`)
+- `dark:` classes tiap elemen
+
+### Convensi Cepat buat AI Agent
+
+- Buttons: lihat `src/partials/others/ui-elements/buttons/` buat varian (default, destructive, outline, ghost, link)
+- Layout: Header di `src/partials/layout/app-layout/header/`, Sidebar di `src/partials/layout/app-layout/sidebar/`
+- Charts: ApexCharts lewat `src/js/components/charts/`, chart partials di `src/partials/main/dashboard/ecommerce/statistics-chart/`
+- Forms: `src/partials/main/forms/form-elements/` (inputs, checkboxes, radio, select, toggle, dll)
+- Tables: `src/partials/main/tables/basic-tables/`
+- Auth pages: `src/partials/others/auth/sign-in/`, `src/partials/others/auth/sign-up/`
+- Pages: full pages di `src/pages/` dengan subfolder `(admin-layout)` dan `(full-width-pages)`
 
 ### Tech Stack
 
-- HTML + Alpine.js + Tailwind CSS v4
-- Webpack for bundling
-- ApexCharts for charts
-- MapLibre GL / Leaflet for maps
-- FullCalendar for calendar
+- html + alpine.js + tailwind css v4
+- webpack buat bundling
+- apexcharts buat chart
+- maplibre gl / leaflet buat map
+- fullcalendar buat calendar
 
 ### Demo
 
@@ -259,8 +257,8 @@ Use this template as reference for building admin dashboards. Key conventions:
 
 ## License
 
-The community edition of TailAdmin is released under the MIT License.
+template community edition rilis di bawah MIT License.
 
 ## Support
 
-If you find this project helpful, please consider giving it a star on GitHub. Your support helps us continue developing and maintaining this template.
+kalo template ini bermanfaat, bintangin repo github ini. support lo membantu kita ngembangkan dan merawat template ini.
